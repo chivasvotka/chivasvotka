@@ -85,6 +85,10 @@ Social media (SMM Panel) services.
 
 </div>
 
+## 🎶 Now Playing
+
+[![Spotify Now Playing](https://spotibadge.vercel.app/api/now-playing/.eJwVzk1PwjAcgPHv0rNL-vJn7bx1Cw4cW1AhAS6m7QpsJDC7WSvG7269Pvkdnh_k0COSL5J3eAfBbWwAhlev0vqghrmrFgOhzk1de77LKinVZjeZ8bvpfdvXp8tNWveZVc17HkbTzhrc5uWwvxdF6ZPw9LY6pNfi2c2_CpabpN6DjmVaL8NMit6tE3Zd1ul2yz8OJ_SA2nhizp1Xo79NFxWL6WIigoIWqcoEZkAUaEwMYSnjYAnjIv13Y3SgDBU4w5xHRI9GA8ustcYwAhRAo98_WGlH2A.gDF_E25loZVTi3z-INzHMwtlWMs.svg?content_size=small&background_type=color&border_color=ffffff&background_color=181414&width=540&height=135)](https://spotibadge.vercel.app/redirect/.eJwVzk1PwjAcgPHv0rNL-vJn7bx1Cw4cW1AhAS6m7QpsJDC7WSvG7269Pvkdnh_k0COSL5J3eAfBbWwAhlev0vqghrmrFgOhzk1de77LKinVZjeZ8bvpfdvXp8tNWveZVc17HkbTzhrc5uWwvxdF6ZPw9LY6pNfi2c2_CpabpN6DjmVaL8NMit6tE3Zd1ul2yz8OJ_SA2nhizp1Xo79NFxWL6WIigoIWqcoEZkAUaEwMYSnjYAnjIv13Y3SgDBU4w5xHRI9GA8ustcYwAhRAo98_WGlH2A.gDF_E25loZVTi3z-INzHMwtlWMs)
+
 <br>
 
 ## 📈 Development
